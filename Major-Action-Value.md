@@ -1,4 +1,4 @@
-| Roll/TN | %Success | Major Action Value (Lower) | Major Action Value (Optimal) | Major Action Value (Upper) |
+| Roll/TN | %Success | Major Action<br/>Value (Lower) | Major Action<br/>Value (Optimal) | Major Action<br/>Value (Upper) |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | 3 | 100 | 0 | 2.5 | 2.5 | 
 | 4 | 99.5 | 1.5 | 2.5 | 2.5 | 
