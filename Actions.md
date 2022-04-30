@@ -1,7 +1,5 @@
 # Major Actions
 asdf
-# Minor Actions
-asdf
 ## Major Action Value Table
 | Roll/TN | %Success | Major Action<br/>Value (Lower) | Major Action<br/>Value (Optimal) | Major Action<br/>Value (Upper) |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
@@ -21,3 +19,5 @@ asdf
 | 16 | 4.6 | 35.5 | 54 | 71.5 | 
 | 17 | 1.9 | 71.5 | 135 | 216 | 
 | 18 | 0.5 | 216 | 540 | 540 |
+# Minor Actions
+asdf
