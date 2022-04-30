@@ -1,3 +1,4 @@
-# Welcome to the adventure-mechanics wiki!
+# Welcome
+Welcome to the adventure-mechanics wiki!
 ## Table of Contents
 * [[Major Action Value]]
