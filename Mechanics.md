@@ -14,10 +14,45 @@ One way I will deviate from some games is that any character attributes for the 
 
 ## Action Components
 ### Success Roll
-The success roll has two components: the base success dice roll and the success roll modifier. The success dice roll for this framework is a 3d6 (3 six-sided dice). In order to succeed at an action you need to achieve combined total of success dice roll and modifier than the target set for the action. In other words 3d6 + modifier >= target number. If the result is greater than or equal the action is successful
+The success roll has two components: the base success dice roll and the success roll modifier. The success dice roll for this framework is a 3d6 (3 six-sided dice). In order to succeed at an action you need to achieve combined total of success dice roll and modifier than the target set for the action. In other words:
 
+_3d6 + modifier >= target number_
+
+If the result is greater than or equal the action is successful. If the action is a simple pass or fail test then the action is complete. Otherwise the value roll happens next.
+### Value Roll
+The value roll is generally used to introduce a second layer of randomness in addition to the success roll. The value may be a static number as well as a dice roll. This component isn't picky about the distribution any roll here as only the average is important. This roll may be a single d6, or d8, or anything really. That roll or flat value is then added to any value modifier. In other words:
+
+_value + value modifier_
+
+The resulting total is applied to the game in a number of ways. In general one or more rolls are performed until the sum of them is higher than a target number. If this was a combat action you would need a total value of damage generated than an opponent has health or hit points.
+
+## Optimizing or Balancing Success and Value Modifiers
+One of the fundamental questions this framework answers in figuring at what values the success and value modifiers are equivalent. This question arises during character advancement where the player if faced with a choice of increasing the chance to succeed or the amount of value generated on a successful roll. That decision can be modeled with a fairly simple equation:
+
+_T(N-1)*(x) = T(N)*(x+1)_
+
+Where:
+* T(N) is the chance to succeed at a particular target number (ie TN11)
+* (x) is the average of the value roll (or flat value)
+* T(N-1) is the chance to succeed if you have a single additional success roll modifier (modifiers reduce the effective target number)
+* (x+1) is the value roll plus a single additional value modifier
+
+###Example Optimal Modifier Balance
+Let's choose 11 as the target number. That means T(11) is 50% or 0.5 and T(11-1) is T(10) or 62.5% or 0.625. We can substitute those numbers and solve for x.
+
+_0.625x = 0.5(x+1)_
+
+_0.625x = 0.5x + 0.5_
+
+_(0.625 - 0.5)x = 0.5_
+
+_x = 0.5/(0.625 - 0.5)_
+
+_x = 4_
+
+This means that the overall value of TN10 with a value roll of 4, is equal to a TN11 with a value roll of 5. Either choice will end up with a average overall roll of 2.5. However the next attribute point you can spend to advance will be more valuable to the TN10 than TN11. That means the overall decision is to invest in value modifier until you get to the break point between your current TN and the next higher.
 ## Action Value Table
-| Roll/TN | %Success | Major Action<br/>Value (Lower) | Major Action<br/>Value (Optimal) | Major Action<br/>Value (Upper) |
+| TN | %Success | Major Action<br/>Value (Lower) | Major Action<br/>Value (Optimal) | Major Action<br/>Value (Upper) |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | 3 | 100 | 0 | 1.5 | 1.5 |
 | 4 | 99.5 | 1.5 | 1.5 | 1.5 |
@@ -35,5 +70,3 @@ The success roll has two components: the base success dice roll and the success 
 | 16 | 4.6 | 35.5 | 54 | 71.5 | 
 | 17 | 1.9 | 71.5 | 135 | 216 | 
 | 18 | 0.5 | 216 | 540 | 540 |
-# Minor Actions
-asdf
