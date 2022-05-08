@@ -40,15 +40,15 @@ Where:
 ### Example Optimal Modifier Balance
 Let's choose 11 as the target number. That means T(11) is 50% or 0.5 and T(11-1) is T(10) or 62.5% or 0.625. We can substitute those numbers and solve for x.
 
-_0.625x = 0.5(x+1)_
+_0.5x = 0.625(x - 1)_
 
-_0.625x = 0.5x + 0.5_
+_0.5x = 0.625x - 0.625_
 
-_(0.625 - 0.5)x = 0.5_
+_(0.5 - 0.625)x = -0.625_
 
-_x = 0.5/(0.625 - 0.5)_
+_x = 0.625/(0.5 - 0.625)_
 
-_x = 4_
+_x = 5_
 
 This means that the overall value of TN10 with a value roll of 4, is equal to a TN11 with a value roll of 5. Either choice will end up with a average overall roll of 2.5. However the next attribute point you can spend to advance will be more valuable to the TN10 than TN11. That means the overall decision is to invest in value modifier until you get to the break point between your current TN and the next higher. Only then to you invest in success roll.
 
