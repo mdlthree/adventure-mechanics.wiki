@@ -29,7 +29,7 @@ The resulting total is applied to the game in a number of ways. In general one o
 ## Optimizing or Balancing Success and Value Modifiers
 One of the fundamental questions this framework answers in figuring at what values the success and value modifiers are equivalent. This question arises during character advancement where the player if faced with a choice of increasing the chance to succeed or the amount of value generated on a successful roll. That decision can be modeled with a fairly simple equation:
 
-_T(N-1)*(x) = T(N)*(x+1)_
+_T(N)*(x) = T(N-1)*(x+1)_
 
 Where:
 * T(N) is the chance to succeed at a particular target number (ie TN11)
