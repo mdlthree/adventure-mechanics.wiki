@@ -46,11 +46,11 @@ _0.5x = 0.625x - 0.625_
 
 _(0.5 - 0.625)x = -0.625_
 
-_x = 0.625/(0.5 - 0.625)_
+_x = -0.625/(0.5 - 0.625)_
 
 _x = 5_
 
-This means that the overall value of TN10 with a value roll of 4, is equal to a TN11 with a value roll of 5. Either choice will end up with a average overall roll of 2.5. However the next attribute point you can spend to advance will be more valuable to the TN10 than TN11. That means the overall decision is to invest in value modifier until you get to the break point between your current TN and the next higher. Only then to you invest in success roll.
+This means that the overall value of TN11 with a value roll of 5, is equal to a TN10 with a value roll of 4. Either choice will end up with a average overall roll of 2.5. However the next attribute point you can spend to advance will be more valuable to the TN11 than TN11. That means the overall decision is to invest in value modifier until you get to the break point between your current TN and the next higher. Only then to you invest in success roll.
 
 ## Optimal Modifier Balance Table
 The following action value table lays out
