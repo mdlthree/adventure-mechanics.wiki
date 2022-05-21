@@ -63,42 +63,46 @@ The next breakpoint few decision points are as follows:
 * At TN8  you increase your chance to hit to TN7  when you have a value of 13.067 or greater
 * At TN7  you increase your chance to hit to TN6  when you have a value of 20.600 or greater
 
-At x-1, this was the point where it was equal to decide invest in hit or value. But beyond x it is suboptimal to invest in value over TN. The decision point is thus at value x, upgrade to T(N-1)
+At x-1, this was the point where it was equal to decide invest in hit or value. But beyond x it is suboptimal to invest in value over TN. Thus the decision is that x is the most value TN should support before increasing chance to hit.
 
 ## Action Value Table
  | TN | Mod | % | Opt | RND Opt | 
  | :--: | :--: | :--: | :--: | :--: | 
- | 17 | -6 | 0.46 | 1.3333 | 1 | 
- | 16 | -5 | 1.85 | 1.6667 | 1 | 
- | 15 | -4 | 4.63 | 2 | 2 | 
- | 14 | -3 | 9.26 | 2.3333 | 2 | 
- | 13 | -2 | 16.2 | 2.6667 | 2 | 
- | 12 | -1 | 25.93 | 3.24 | 3 | 
- | 11 | 0 | 37.5 | 4 | 4 | 
- | 10 | 1 | 50 | 5 | 5 | 
- | 9 | 2 | 62.5 | 6.4 | 6 | 
- | 8 | 3 | 74.07 | 8.619 | 8 | 
- | 7 | 4 | 83.8 | 13.0667 | 13 | 
- | 6 | 5 | 90.74 | 20.6 | 20 | 
- | 5 | 6 | 95.37 | 35.3333 | 35 | 
- | 4 | 7 | 98.15 | 71.6667 | 71 | 
- | 3 | 8 | 99.54 | 216 | 216 | 
+ | 18 | -7 | 0.46 | 1.3333 | 1 | 
+ | 17 | -6 | 1.85 | 1.6667 | 1 | 
+ | 16 | -5 | 4.63 | 2 | 2 | 
+ | 15 | -4 | 9.26 | 2.3333 | 2 | 
+ | 14 | -3 | 16.2 | 2.6667 | 2 | 
+ | 13 | -2 | 25.93 | 3.24 | 3 | 
+ | 12 | -1 | 37.5 | 4 | 4 | 
+ | 11 | 0 | 50 | 5 | 5 | 
+ | 10 | 1 | 62.5 | 6.4 | 6 | 
+ | 9 | 2 | 74.07 | 8.619 | 8 | 
+ | 8 | 3 | 83.8 | 13.0667 | 13 | 
+ | 7 | 4 | 90.74 | 20.6 | 20 | 
+ | 6 | 5 | 95.37 | 35.3333 | 35 | 
+ | 5 | 6 | 98.15 | 71.6667 | 71 | 
+ | 3 | 7 | 99.54 | 216 | 216 | 
 
-## Optimal Modifier Balance Table
-The following action value table lays out the optimal advancement decision for all 3d6 outcomes. The simplest way to read it is to focus on the modifier column and the RND Opt (round optimal) column. It isn't useful for most of the decimal results and the important part is to upgrade when your value is greater than RND Opt, hence rounding up. This rounding also makes several focus tiers the same, so we can trim it down.
+This value table lays out the optimal advancement decision for all 3d6 outcomes. The simplest way to read it is to focus on the modifier column and the RND Opt (round optimal) column. It isn't useful for most of the decimal results and the important part is to upgrade when your value is greater than RND Opt, hence rounding up. This rounding also makes several focus tiers the same, so we can trim it down.
 
 ## Focus Value
  | Focus | Value | 
  | :--: | :--: | 
- | -5 | 1 | 
- | -2 | 2 | 
- | -1 | 3 | 
- | 0 | 4 | 
- | 1 | 5 | 
- | 2 | 6 | 
- | 3 | 8 | 
- | 4 | 13 | 
- | 5 | 20 | 
- | 6 | 35 | 
- | 7 | 71 | 
- | 8 | 216 | 
+ | -6 | 1 | 
+ | -3 | 2 | 
+ | -2 | 3 | 
+ | -1 | 4 | 
+ | 0 | 5 | 
+ | 1 | 6 | 
+ | 2 | 8 | 
+ | 3 | 13 | 
+ | 4 | 20 | 
+ | 5 | 35 | 
+ | 6 | 71 | 
+ | 7 | 216 | 
+
+This table will be used to price upgrade for focus upgrades. It is also used to anchor the action economy using the TN11 optimal value.
+
+## Action Economy
+The least modified action is the TN11 which is a 50% chance to succeed. We can use this as the base action and use it's optimal value of 5 to base the value of a single action. This offers maximum value to the game.
