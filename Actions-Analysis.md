@@ -1,5 +1,5 @@
-# Actions Analysis
-## Background
+
+# Background
 An action is something that a character wishes to perform. Examples include:
 * running or jumping with obstacles
 * swing a sword
@@ -26,7 +26,7 @@ _value + value modifier_
 
 The resulting total is applied to the game in a number of ways. In general one or more rolls are performed until the sum of them is higher than a target number. If this was a combat action you would need a total value of damage generated than an opponent has health or hit points.
 
-## Optimizing or Balancing Success and Value Modifiers
+# Optimizing or Balancing Success and Value Modifiers
 One of the fundamental questions this framework answers in figuring at what values the success and value modifiers are equivalent. This question arises during character advancement where the player if faced with a choice of increasing the chance to succeed or the amount of value generated on a successful roll. That decision can be modeled with a fairly simple equation:
 
 _T(N-1)*(x-1) = T(N)*(x)_
@@ -37,7 +37,7 @@ Where:
 * T(N-1) is the chance to succeed if you have a single additional success roll modifier (modifiers reduce the effective target number)
 * (x-1) is the value roll minus a single additional value modifier
 
-### Example Optimal Modifier Balance
+## Example Optimal Modifier Balance
 Let's choose 11 as the target number. That means T(11) is 50% or 0.5 and T(11-1) is T(10) or 62.5% or 0.625. We can substitute those numbers and solve for x.
 
 _0.625(x-1) = 0.5x_
@@ -65,7 +65,7 @@ The next breakpoint few decision points are as follows:
 
 At x-1, this was the point where it was equal to decide invest in hit or value. But beyond x it is suboptimal to invest in value over TN. Thus the decision is that x is the most value TN should support before increasing chance to hit.
 
-### Action Modifier Value Table
+## Action Modifier Value Table
  | Mod | % | Opt | RND Opt | 
  | :--: | :--: | :--: | :--: | 
  | -7 | 0.46 | 1.3333 | 1 | 
@@ -88,7 +88,7 @@ _RND Opt is rounded down to the nearest whole number since the analysis is done 
 
 This value table lays out the optimal advancement decision for all 3d6 outcomes. The simplest way to read it is to focus on the modifier column and the RND Opt (round optimal) column. This table will be used to price upgrade for focus upgrades. It is also used to anchor the action economy using the TN11 optimal value.
 
-## Effort in a Roll
+# Effort in a Roll
 While finding the optimal value of a TN11 is great and all, another natural place to start figuring out the 3d6 action is by thinking of how rare or how many times you need to roll before you succeed with a given target number (TN). To figure this out you need to understand that the underlying probability of succeeding at a die roll is a geometric distribution. That distribution models how many rolls are needed before the first success which is the mean of the geometric distribution. The formula for the mean is 1/x where x is the probability of success. Going back to TN11 where there is a 50% of success, there is a mean of 1/0.5 or 2 for the average number of rolls until your first success. This is a pretty intuitive result. We can extend that to the whole 3d6 die space easily. Overall this represents the effort or rarity of a certain TN action (unmodified).
 
 Before continuing we will stay on the TN11 discussion and now put the optimal value of 5 with this geometric mean of 2. We would like these numbers to be the same so we can know exactly the perfect effort and know the underlying value. We can set up the equation to find the relation between the two number 5 and 2 in a multiplicative sense.
@@ -99,7 +99,7 @@ _x = 2.5_
 
 This can mean that 2.5 is the base action value of the 3d6 roll. We have calculated it based around TN11 as that maps to a pure unmodified roll. Thus a guarateed action (TN3/100%) has a value of 1*2.5 = 2.5. An impossible action (TN18/0.46%) has a massive value of 2.5*216 = 540. Every action essentially bets 2.5 value on a roll, and you will get back your odds in return if successful. In the long run the bets will be fair and do not make extra, or lose extra.
 
-### Action Value Table
+## Action Value Table
 
  | TN | % | Rolls | Value | RND Value | 
  | :--: | :--: | :--: | :--: | :--: | 
@@ -122,7 +122,7 @@ This can mean that 2.5 is the base action value of the 3d6 roll. We have calcula
 
 _RND Value is rounded to the nearest 0.5 as average value of dice rolls is at most 1 decimal place and either 0.0 or 0.5._
 
-## Analysis Summary
+# Analysis Summary
 We have two big results of examining the action and the action economy.
 1. relative prices between improving damage or value and improving the chance to hit. This means we can create a numerical progression system the reflects the shape of the dice curve which will provide intuitive feedback for making progression choices.
 2. A basis to classify actions with an appropriate target number based on the action economy.
