@@ -65,44 +65,59 @@ The next breakpoint few decision points are as follows:
 
 At x-1, this was the point where it was equal to decide invest in hit or value. But beyond x it is suboptimal to invest in value over TN. Thus the decision is that x is the most value TN should support before increasing chance to hit.
 
+## Action Modifier Value Table
+ | Mod | % | Opt | RND Opt | 
+ | :--: | :--: | :--: | :--: | 
+ | -7 | 0.46 | 1.3333 | 1 | 
+ | -6 | 1.85 | 1.6667 | 1 | 
+ | -5 | 4.63 | 2 | 2 | 
+ | -4 | 9.26 | 2.3333 | 2 | 
+ | -3 | 16.2 | 2.6667 | 2 | 
+ | -2 | 25.93 | 3.24 | 3 | 
+ | -1 | 37.5 | 4 | 4 | 
+ | 0 | 50 | 5 | 5 | 
+ | 1 | 62.5 | 6.4 | 6 | 
+ | 2 | 74.07 | 8.619 | 8 | 
+ | 3 | 83.8 | 13.0667 | 13 | 
+ | 4 | 90.74 | 20.6 | 20 | 
+ | 5 | 95.37 | 35.3333 | 35 | 
+ | 6 | 98.15 | 71.6667 | 71 | 
+ | 7 | 99.54 | 216 | 216 | 
+
+_RND Opt is rounded down to the nearest whole number since the analysis is done by trading a value and modifiers in whole numbers. The character progression system does not award fractional bonuses._
+
+This value table lays out the optimal advancement decision for all 3d6 outcomes. The simplest way to read it is to focus on the modifier column and the RND Opt (round optimal) column. This table will be used to price upgrade for focus upgrades. It is also used to anchor the action economy using the TN11 optimal value.
+
+## Effort in a Roll
+While finding the optimal value of a TN11 is great and all, another natural place to start figuring out the 3d6 action is by thinking of how rare or how many times you need to roll before you succeed with a given target number (TN). To figure this out you need to understand that the underlying probability of succeeding at a die roll is a geometric distribution. That distribution models how many rolls are needed before the first success which is the mean of the geometric distribution. The formula for the mean is 1/x where x is the probability of success. Going back to TN11 where there is a 50% of success, there is a mean of 1/0.5 or 2 for the average number of rolls until your first success. This is a pretty intuitive result. We can extend that to the whole 3d6 die space easily. Overall this represents the effort or rarity of a certain TN action (unmodified).
+
+Before continuing we will stay on the TN11 discussion and now put the optimal value of 5 with this geometric mean of 2. We would like these numbers to be the same so we can know exactly the perfect effort and know the underlying value. We can set up the equation to find the relation between the two number 5 and 2 in a multiplicative sense.
+
+_2*x = 5_
+
+_x = 2.5_
+
+This can mean that 2.5 is the base action value of the 3d6 roll. We have calculated it based around TN11 as that maps to a pure unmodified roll. Thus a guarateed action (TN3/100%) has a value of 1*2.5 = 2.5. An impossible action (TN18/0.46%) has a massive value of 2.5*216 = 540. Every action essentially bets 2.5 value on a roll, and you will get back your odds in return if successful. In the long run the bets will be fair and do not make extra, or lose extra.
+
 ## Action Value Table
- | TN | Mod | % | Opt | RND Opt | 
+
+ | TN | % | Rolls | Value | RND Value | 
  | :--: | :--: | :--: | :--: | :--: | 
- | 18 | -7 | 0.46 | 1.3333 | 1 | 
- | 17 | -6 | 1.85 | 1.6667 | 1 | 
- | 16 | -5 | 4.63 | 2 | 2 | 
- | 15 | -4 | 9.26 | 2.3333 | 2 | 
- | 14 | -3 | 16.2 | 2.6667 | 2 | 
- | 13 | -2 | 25.93 | 3.24 | 3 | 
- | 12 | -1 | 37.5 | 4 | 4 | 
- | 11 | 0 | 50 | 5 | 5 | 
- | 10 | 1 | 62.5 | 6.4 | 6 | 
- | 9 | 2 | 74.07 | 8.619 | 8 | 
- | 8 | 3 | 83.8 | 13.0667 | 13 | 
- | 7 | 4 | 90.74 | 20.6 | 20 | 
- | 6 | 5 | 95.37 | 35.3333 | 35 | 
- | 5 | 6 | 98.15 | 71.6667 | 71 | 
- | 3 | 7 | 99.54 | 216 | 216 | 
+ | 3 | 100 | 1 | 2.5 | 2.5 | 
+ | 4 | 99.54 | 1.005 | 2.5125 | 2.5 | 
+ | 5 | 98.15 | 1.019 | 2.5475 | 2.5 | 
+ | 6 | 95.37 | 1.049 | 2.6225 | 2.5 | 
+ | 7 | 90.74 | 1.102 | 2.755 | 3 | 
+ | 8 | 83.8 | 1.193 | 2.9825 | 3 | 
+ | 9 | 74.07 | 1.35 | 3.375 | 3.5 | 
+ | 10 | 62.5 | 1.6 | 4 | 4 | 
+ | 11 | 50 | 2 | 5 | 5 | 
+ | 12 | 37.5 | 2.667 | 6.6675 | 6.5 | 
+ | 13 | 25.93 | 3.857 | 9.6425 | 9.5 | 
+ | 14 | 16.2 | 6.171 | 15.4275 | 15.5 | 
+ | 15 | 9.26 | 10.8 | 27 | 27 | 
+ | 16 | 4.63 | 21.6 | 54 | 54 | 
+ | 17 | 1.85 | 54 | 135 | 135 | 
+ | 18 | 0.46 | 216 | 540 | 540 | 
 
-This value table lays out the optimal advancement decision for all 3d6 outcomes. The simplest way to read it is to focus on the modifier column and the RND Opt (round optimal) column. It isn't useful for most of the decimal results and the important part is to upgrade when your value is greater than RND Opt, hence rounding up. This rounding also makes several focus tiers the same, so we can trim it down.
-
-## Focus Value
- | Focus | Value | 
- | :--: | :--: | 
- | -6 | 1 | 
- | -3 | 2 | 
- | -2 | 3 | 
- | -1 | 4 | 
- | 0 | 5 | 
- | 1 | 6 | 
- | 2 | 8 | 
- | 3 | 13 | 
- | 4 | 20 | 
- | 5 | 35 | 
- | 6 | 71 | 
- | 7 | 216 | 
-
-This table will be used to price upgrade for focus upgrades. It is also used to anchor the action economy using the TN11 optimal value.
-
-## Action Economy
-The least modified action is the TN11 which is a 50% chance to succeed. We can use this as the base action and use it's optimal value of 5 to base the value of a single action. This offers maximum value to the game.
+_RND Value is rounded to the nearest 0.5 as average value of dice rolls is at most 1 decimal place and either 0.0 or 0.5._
