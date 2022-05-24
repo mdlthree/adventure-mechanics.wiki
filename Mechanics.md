@@ -65,7 +65,7 @@ The next breakpoint few decision points are as follows:
 
 At x-1, this was the point where it was equal to decide invest in hit or value. But beyond x it is suboptimal to invest in value over TN. Thus the decision is that x is the most value TN should support before increasing chance to hit.
 
-## Action Modifier Value Table
+### Action Modifier Value Table
  | Mod | % | Opt | RND Opt | 
  | :--: | :--: | :--: | :--: | 
  | -7 | 0.46 | 1.3333 | 1 | 
@@ -99,7 +99,7 @@ _x = 2.5_
 
 This can mean that 2.5 is the base action value of the 3d6 roll. We have calculated it based around TN11 as that maps to a pure unmodified roll. Thus a guarateed action (TN3/100%) has a value of 1*2.5 = 2.5. An impossible action (TN18/0.46%) has a massive value of 2.5*216 = 540. Every action essentially bets 2.5 value on a roll, and you will get back your odds in return if successful. In the long run the bets will be fair and do not make extra, or lose extra.
 
-## Action Value Table
+### Action Value Table
 
  | TN | % | Rolls | Value | RND Value | 
  | :--: | :--: | :--: | :--: | :--: | 
@@ -121,3 +121,8 @@ This can mean that 2.5 is the base action value of the 3d6 roll. We have calcula
  | 18 | 0.46 | 216 | 540 | 540 | 
 
 _RND Value is rounded to the nearest 0.5 as average value of dice rolls is at most 1 decimal place and either 0.0 or 0.5._
+
+## Action Summary
+We have two big results of examining the action and the action economy.
+1. relative prices between improving damage or value and improving the chance to hit. This means we can create a numerical progression system the reflects the shape of the dice curve which will provide intuitive feedback for making progression choices.
+2. A basis to classify actions with an appropriate target number based on the action economy.
