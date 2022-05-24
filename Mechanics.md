@@ -1,5 +1,5 @@
-# Actions
-## Action Analysis Background
+# Actions Analysis
+## Background
 An action is something that a character wishes to perform. Examples include:
 * running or jumping with obstacles
 * swing a sword
@@ -122,7 +122,7 @@ This can mean that 2.5 is the base action value of the 3d6 roll. We have calcula
 
 _RND Value is rounded to the nearest 0.5 as average value of dice rolls is at most 1 decimal place and either 0.0 or 0.5._
 
-## Action Summary
+## Analysis Summary
 We have two big results of examining the action and the action economy.
 1. relative prices between improving damage or value and improving the chance to hit. This means we can create a numerical progression system the reflects the shape of the dice curve which will provide intuitive feedback for making progression choices.
 2. A basis to classify actions with an appropriate target number based on the action economy.
