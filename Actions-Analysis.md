@@ -122,6 +122,59 @@ This can mean that 2.5 is the base action value of the 3d6 roll. We have calcula
 
 _RND Value is rounded to the nearest 0.5 as average value of dice rolls is at most 1 decimal place and either 0.0 or 0.5._
 
+# Useful Rows
+There are a number of rows that are not as useful due to the rounding making the values. Also one that is missing technically and while not useful, it serves to complete the table. If we add a -8 value for the focus of 1. This completes the table so there is a value for every outcome of 3d6. While it is not optimal, it is the lowest value as zero would be silly. Regardless we have a full list of 16 elements where the -8 to 7 focus list maps directly to the 3 to 18 value TN list
+
+## Combined Table with Row Labels
+ | Row | TN | TN Value | Mod | Mod Value | 
+ | :--: | :--: | :--: | :--: | :--: | 
+ | 1 | 3 | 2.5 | -8 | 1 | 
+ | 2 | 4 | 2.5 | -7 | 1 | 
+ | 3 | 5 | 2.5 | -6 | 1 | 
+ | 4 | 6 | 2.5 | -5 | 2 | 
+ | 5 | 7 | 3 | -4 | 2 | 
+ | 6 | 8 | 3 | -3 | 2 | 
+ | 7 | 9 | 3.5 | -2 | 3 | 
+ | 8 | 10 | 4 | -1 | 4 | 
+ | 9 | 11 | 5 | 0 | 5 | 
+ | 10 | 12 | 6.5 | 1 | 6 | 
+ | 11 | 13 | 9.5 | 2 | 8 | 
+ | 12 | 14 | 15.5 | 3 | 13 | 
+ | 13 | 15 | 27 | 4 | 20 | 
+ | 14 | 16 | 54 | 5 | 35 | 
+ | 15 | 17 | 135 | 6 | 71 | 
+ | 16 | 18 | 540 | 7 | 216 | 
+
+## Steps to clean up the list
+* add row 1 as mentioned
+* remove rows 2 and 3 as they repeat the TN and mod values of row 1. We decide to keep row one as it is a boundary value of the 3d6 outcomes
+* remove rows 4 and 5 due to the TN value being the same as row 1 and mod values being the same as row 6
+* the rest of the table does not have any repeating values for either TN or mod value and the clean up is done.
+
+## Simplified TN Mod Value Table
+ | TN | TN Value | Mod | Mod Value | 
+ | :--: | :--: | :--: | :--: | 
+ | 3 | 2.5 | -8 | 1 | 
+ | 8 | 3 | -3 | 2 | 
+ | 9 | 3.5 | -2 | 3 | 
+ | 10 | 4 | -1 | 4 | 
+ | 11 | 5 | 0 | 5 | 
+ | 12 | 6.5 | 1 | 6 | 
+ | 13 | 9.5 | 2 | 8 | 
+ | 14 | 15.5 | 3 | 13 | 
+ | 15 | 27 | 4 | 20 | 
+ | 16 | 54 | 5 | 35 | 
+ | 17 | 135 | 6 | 71 | 
+ | 18 | 540 | 7 | 216 | 
+
+# Uses for the TN Mod Value Table
+## Action Value for a given TN
+In the game we want to perform rolls at a given difficulty. How much damage, or healing or otherwise should a difficulty grant? Use the TN and TN Value columns to figure that out.
+
+## Equivalent Focus Value as Compared to Ability
+In the game we have two ways to progress or improve roll outcomes. Either directly with value (like more strength or better damage weapons or spells) or with a higher chance to hit. That is where the Mod and Mod Value columns are used. In order purchase xxxx 
+
+
 # Analysis Summary
 We have two big results of examining the action and the action economy.
 1. relative prices between improving damage or value and improving the chance to hit. This means we can create a numerical progression system the reflects the shape of the dice curve which will provide intuitive feedback for making progression choices.
