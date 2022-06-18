@@ -1,1 +1,0 @@
-implementations of the mechanics towards a real adventure
