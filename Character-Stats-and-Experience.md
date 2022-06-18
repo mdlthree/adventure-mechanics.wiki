@@ -12,6 +12,25 @@ To start we look at the Simplified TN Mod Value table and look at the TN12 and T
 ### Ability Advancement Table
  | New Ability Rating | XP Required | 
  | :--: | :--: | 
+ | na | 0 |
+ | -8  | 200 | 
+ | -3  | 400 | 
+ | -2  | 600 | 
+ | -1  | 800 | 
+ | 0   | 1000 | 
+ | 1   | 1,200 | 
+ | 2   | 3,000 | 
+ | 3   | 11,000 | 
+ | 4   | 23,800 | 
+ | 5   | 84,000| 
+ | 6   | 385,200 | 
+ | 7   | 4,176,000 | 
+
+To make the ability advancement table smaller (not 216 rows) we will take the same tiers the focuses create and average the cost of the abilities over the entire tier. Looking at the TN12/13 example as it compares to 2 to 3 ability tier we see that each of those is 1500 xp each, while the gap between TN 12 and 13 would have been 1400 + 1600 = 3000, but divided by two to get the average of 1500 xp each. Numerically equivalent in the long run, but the first half of abilities in the tier being more expensive than if the pure calculation was used, but also the later ones are cheaper too. So it comes out nicely to have a much smaller table.
+
+### Ability Advancement Table
+ | New Ability Rating | XP Required | 
+ | :--: | :--: | 
  | -5 | 0 |
  | -4  | 200 | 
  | -3  | 400 | 
