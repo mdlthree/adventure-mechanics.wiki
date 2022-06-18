@@ -88,34 +88,7 @@ _RND Opt is rounded down to the nearest whole number since the analysis is done 
 
 This value table lays out the optimal advancement decision for all 3d6 outcomes. The simplest way to read it is to focus on the modifier column and the RND Opt (round optimal) column. This table will be used to price upgrade for focus upgrades. It is also used to anchor the action economy using the TN11 optimal value.
 
-## Pricing of modifiers with XP
-In the game we have two ways to progress or improve roll outcomes. Either directly with value (like more strength or better damage weapons or spells) or with a higher chance to hit. That is where the Mod and Mod Value columns are used. In order purchase we need to trade XP for the upgrade. To do this we look for an interesting constant that we can multiply against the rounded optimal value. You can pick your own if you want but here is what I suggest based on some experiments.
 
-I like using a base XP multiplier of 200. I like it for a few cosmetic reasons. Numerically they are all properly related by the math and the multiplier doesn't change that relationship.
-* it is a factor of 100 which makes the resulting numbers look nicer with the zero last digit
-* it is a factor of 2 which makes all numbers even and that is pleasing as well (like the 13 turns into a 2600)
-* it creates three tiers that are differentiated but the number of digits. The negative modifiers are in the 100s, zero to five are in the 1000s, and 6 and 7 are in the 10000s.
-
-The base of 20 can also be applied to purchasing ability score improvements. In this framework we have separated ability scores and focus modifiers. This makes ability score much less powerful which makes them cheaper. I would recommend two ways to price abilities.
-
-### Ability Score Pricing (Constant)
-The price of an ability score is 200*5 + 200*Score. The centers the value of a TN 11 ability of 5 to the ability score of zero. That is where the 100 comes from. This puts the minimum ability score at -5, which costs zero. Every ability score increase costs a constant 20 XP.
-
-## Modifier XP Price Table
- | Mod | Total XP | Inc XP | 
- | :--: | :--: | :--: | 
- | -8 | 20 | 20 | 
- | -3 | 40 | 20 | 
- | -2 | 60 | 20 | 
- | -1 | 80 | 20 | 
- | 0 | 100 | 20 | 
- | 1 | 120 | 20 | 
- | 2 | 160 | 40 | 
- | 3 | 260 | 100 | 
- | 4 | 400 | 140 | 
- | 5 | 700 | 300 | 
- | 6 | 1420 | 720 | 
- | 7 | 4320 | 2900 | 
 
 # Effort in a Roll
 While finding the optimal value of a TN11 is great and all, another natural place to start figuring out the 3d6 action is by thinking of how rare or how many times you need to roll before you succeed with a given target number (TN). To figure this out you need to understand that the underlying probability of succeeding at a die roll is a geometric distribution. That distribution models how many rolls are needed before the first success which is the mean of the geometric distribution. The formula for the mean is 1/x where x is the probability of success. Going back to TN11 where there is a 50% of success, there is a mean of 1/0.5 or 2 for the average number of rolls until your first success. This is a pretty intuitive result. We can extend that to the whole 3d6 die space easily. Overall this represents the effort or rarity of a certain TN action (unmodified).
