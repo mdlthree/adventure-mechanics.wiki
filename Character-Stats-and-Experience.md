@@ -5,23 +5,23 @@ I like using a base XP multiplier of 200. I like it for a few cosmetic reasons. 
 * it is a factor of 2 which makes all numbers even and that is pleasing as well (like the 13 turns into a 2600)
 * it creates three tiers that are differentiated but the number of digits. The negative modifiers are in the 100s, zero to five are in the 1000s, and 6 and 7 are in the 10000s.
 
-The base of 20 can also be applied to purchasing ability score improvements. In this framework we have separated ability scores and focus modifiers. This makes ability score much less powerful which makes them cheaper. I would recommend two ways to price abilities.
+The base of 200 can also be applied to purchasing ability score improvements. In this framework we have separated ability scores and focus modifiers. This makes ability score much less powerful which makes them cheaper. The center of the value of a TN 11 ability of 5 to the ability score of zero. This puts the minimum ability score at -5, which costs zero. Every ability score increase costs a constant  additional 200 XP. One downside to this ability pricing method is that you end up with 216 difference prices. We can fix that by switching to pricing focus modifiers as there much fewer numbers.
 
-### Ability Score Pricing (Constant)
-The price of an ability score is 200x(Score+5). The centers the value of a TN 11 ability of 5 to the ability score of zero. That is where the 100 comes from. This puts the minimum ability score at -5, which costs zero. Every ability score increase costs a constant 20 XP.
+To start we look at the Simplified TN Mod Value table and look at the TN12 and TN13 values of 6 and 8. Lower than six it is a simple plus one for each TN. However At TN12 it is a jump of 2. We will do the simple thing and say you must pay for both the 7 and 8 value as if there were something in between. Instead of just 1400 XP, we also add the 1600 XP so we have both values paid for. This method builds the following table for focus modifiers.
 
-## Modifier XP Price Table
- | Mod | Total XP | Inc XP | 
- | :--: | :--: | :--: | 
- | -8 | 20 | 20 | 
- | -3 | 40 | 20 | 
- | -2 | 60 | 20 | 
- | -1 | 80 | 20 | 
- | 0 | 100 | 20 | 
- | 1 | 120 | 20 | 
- | 2 | 160 | 40 | 
- | 3 | 260 | 100 | 
- | 4 | 400 | 140 | 
- | 5 | 700 | 300 | 
- | 6 | 1420 | 720 | 
- | 7 | 4320 | 2900 | 
+### Ability Advancement Table
+ | New Ability Rating | XP Required | 
+ | :--: | :--: | 
+ | -5 | 0 |
+ | -4  | 200 | 
+ | -3  | 400 | 
+ | -2  | 600 | 
+ | -1  | 800 | 
+ | 0   | 1000 | 
+ | 1   | 1,200 | 
+ | 2 to 3   | 1,500 | 
+ | 4 to 8   | 2,200 | 
+ | 9 to 15   | 3,400 | 
+ | 16 to 30   | 5,600 | 
+ | 31 to 66  | 10,700 | 
+ | 67 to 211   | 28,800 | 
