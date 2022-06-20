@@ -9,8 +9,8 @@ The base of 200 can also be applied to purchasing ability score improvements. In
 
 To start we look at the Simplified TN Mod Value table and look at the TN12 and TN13 values of 6 and 8. Lower than six it is a simple plus one for each TN. However At TN12 it is a jump of 2. We will do the simple thing and say you must pay for both the 7 and 8 value as if there were something in between. Instead of just 1400 XP, we also add the 1600 XP so we have both values paid for. This method builds the following table for focus modifiers.
 
-### Ability Advancement Table
- | New Ability Rating | XP Required | 
+### Focus Advancement Table
+ | New Focus Rating | XP Required | 
  | :--: | :--: | 
  | na | 0 |
  | -8  | 200 | 
