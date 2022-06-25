@@ -1,3 +1,5 @@
+![ability focus xp](https://user-images.githubusercontent.com/1965573/175792502-a2ee6f82-c181-48b3-972f-ad36f6544c72.png)
+
 In the game we have two ways to progress or improve roll outcomes. Either directly with value (like more strength or better damage weapons or spells) or with a higher chance to hit. That is where the Mod and Mod Value columns are used. In order purchase we need to trade XP for the upgrade. To do this we look for an interesting constant that we can multiply against the rounded optimal value. You can pick your own if you want but here is what I suggest based on some experiments.
 
 I like using a base XP multiplier of 200. I like it for a few cosmetic reasons. Numerically they are all properly related by the math and the multiplier doesn't change that relationship.
@@ -6,7 +8,6 @@ I like using a base XP multiplier of 200. I like it for a few cosmetic reasons. 
 * it creates three tiers that are differentiated but the number of digits. The negative modifiers are in the 100s, zero to five are in the 1000s, and 6 and 7 are in the 10000s.
 
 The base of 200 can also be applied to purchasing ability score improvements. In this framework we have separated ability scores and focus modifiers. This makes ability score much less powerful which makes them cheaper. The center of the value of a TN 11 ability of 5 to the ability score of zero. This puts the minimum ability score at -5, which costs zero. Every ability score increase costs a constant  additional 200 XP. One downside to this ability pricing method is that you end up with 216 difference prices. We can fix that by switching to pricing focus modifiers as there much fewer numbers.
-
 To start we look at the Simplified TN Mod Value table and look at the TN12 and TN13 values of 6 and 8. Lower than six it is a simple plus one for each TN. However At TN12 it is a jump of 2. We will do the simple thing and say you must pay for both the 7 and 8 value as if there were something in between. Instead of just 1400 XP, we also add the 1600 XP so we have both values paid for. This method builds the following table for focus modifiers.
 
 ### Focus Advancement Table
