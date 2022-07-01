@@ -20,9 +20,3 @@ The only mention of a passive-like test in AGE is in Modern AGE under "passive o
  | 18 | 216 | 
 
 For example a character needs Strength 5 to passively overcome an TN11 test without a roll
-
-## Potential Applications
-There are a number of interesting  results of using this table for passive results.
-
-### Dodge action
-In this framework actions are now rolls to succeed, not to succeed against a target. Add in this new passive table one could conceive using a minor action called "Dodge" to respond to one attack. A dodge with DEX 5 would cancel one TN11 attack.
