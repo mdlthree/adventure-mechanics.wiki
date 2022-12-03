@@ -5,12 +5,24 @@ One of the important assumptions of this framework is how abilities and focuses 
 The second important aspect is how chance to hit and value are related under the 3d6 probability curve. I wanted to understand the optimal investment decisions in order to guide design. The result is the value mod table which tells you when that decision is best. Using that table we can accurately price focuses as compared to abilities. Hence the abilities are a simple linear improvement while to focuses are non-linear and cost more per improvement in order to balance their investment and promote more investment in abilities.
 
 # Ability Advancement
-Ability advancement is a straight forward formula. Each increase cost one advancement.
+Ability advancement is a straight forward formula. Each increase cost one advancement. Strictly speaking an ability score of zero costs 5, I offset all costs by 5 so that the zero row lines up. There is no reason to have an upper limit with this linear scale.
+| Ability | Total Advancements | 
+| :--: | :--: | 
+| -3 | -3 | 
+| -2 | -2 | 
+| -1 | -1 | 
+| 0 | 0 | 
+| 1 | 1 | 
+| 2 | 2 | 
+| ... | ... | 
+| n | n | 
+| ... | ... | 
 
-
+# Focus Advancement
+The focus advancement table is created by mapping all abilities from -5 to 210 and figuring out the optimal focus for each value. Then I count how many advancements use a particular focus to be optional. The focus cost is the some of those. Additionally instead of value a focus of zero cost 5 we offset all costs so it can be zero instead. This is numerically equivalent. The range of focus could technically be from -8 to +7. The lower values all round to similar values, while the +7 only has one optimal value of 215 and higher which is either a cost of one or infinity and as such I cap the focus to +6 to ignore that extreme.
 | Focus | Total Advancements | Incremental Advancements | 
-| :--: | :--: |  | 
-| -3 | -3 |  | 
+| :--: | :--: | :--: | 
+| -3 | -3 | - | 
 | -2 | -2 | 1 | 
 | -1 | -1 | 1 | 
 | 0 | 0 | 1 | 
@@ -20,3 +32,6 @@ Ability advancement is a straight forward formula. Each increase cost one advanc
 | 4 | 48 | 34 | 
 | 5 | 129 | 81 | 
 | 6 | 210 | 81 | 
+
+# Optimal Advancement Strategy
+The idea by using the optimal focus/value approach is that the player spend equal advancements on focus and abilities so their overall value is maximized. The cost of higher level focuses gets expensive quickly but for a good reason, the player should be maximizing value by improving abilities instead.
