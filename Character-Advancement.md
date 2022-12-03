@@ -35,3 +35,9 @@ The focus advancement table is created by mapping all abilities from -5 to 210 a
 
 # Optimal Advancement Strategy
 The idea by using the optimal focus/value approach is that the player spend equal advancements on focus and abilities so their overall value is maximized. The cost of higher level focuses gets expensive quickly but for a good reason, the player should be maximizing value by improving abilities instead.
+
+# Experience Implementation
+A GM needs to only figure out how much XP per advancement they need to award and the advancement costs will keep everything balanced for relative cost. I would recommend deciding how much XP for an average encounter (Fantasy AGE uses 250 XP) and how many average encounters should be rewarded with a level up. Let's say you wanted 4 average encounters per level up at 250XP per encounter, then you want each advancement to cost 1000 XP.
+
+To match better the Fantasy AGE (and other AGE) way you would likely want to award two advancements (since you originally get one ability advancement and one focus advancement) and one opportunity to select a new skill/spell/talent/specialization. Skills or spells or etc don't have an additional cost at the moment (more research to come, but perhaps they stay "free" but an additional one is chosen when ever an advancement is purchased).
+Another thing to note is that Fantasy AGE awards about two advancements per level (one ability and one focus). Since there are many things a player may want to advance, take that into consideration as well. For the previous example you may reduce the advancement cost to 500 XP.
