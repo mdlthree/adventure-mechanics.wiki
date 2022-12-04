@@ -6,7 +6,6 @@ The only mention of a passive-like test in AGE is in Modern AGE under "passive o
 ## Simplified TN Mod Value Table
  | TN | Equivalent<br/>Ability Score | 
  | :--: | :--: | 
- | 3 | 1 | 
  | 8 | 2 | 
  | 9 | 3 | 
  | 10 | 4 | 
