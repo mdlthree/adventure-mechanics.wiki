@@ -1,8 +1,9 @@
-A passive test is a numerical check against the character that does not have a roll component. This is either for speeding up the game for simple tasks, for tests on characters that are unaware or *not focusing* on the thing specifically, and/or an quick way for a GM to determine outcomes silently.
+A passive test is a numerical check against the character that does not have a roll component. This is either for speeding up the game for simple tasks, for tests on characters that are unaware or *not focusing* on the thing specifically, and/or an quick way for a GM to determine outcomes silently. The only mention of a passive-like test in AGE is in Modern AGE under "passive opposition". That rule only replaces the 3d6 roll with a constant 10 plus modifiers. We can replace the arbitrary constant 10 with our definition of value where a TN 11 has a value of 5. Therefore we use that equivalence and work the other way. If you have 5 value (such as 5 Strength) you can pass the test with out rolling. However I would say the ability score has been used and cannot be also added to value roll (if it has one).
 
-The only mention of a passive-like test in AGE is in Modern AGE under "passive opposition". That rule only replaces the 3d6 roll with a constant 10 plus modifiers. This doesn't factor in the active versus passive implication and adding a focus mod to a passive test seems inappropriate. Using the Simplified TN Mod Value table we can devise a way to implement passive tests by matching an a TN with an equivalent ability score. The following table is the Simplified TN Mod Value Table with TN Value and Mod removed so we have TN and then Mod Value is relabled to ability score.
+## Equivalent Ability Score
+For a passive test you can use the corresponding ability ... WIP
 
-## Simplified TN Mod Value Table
+## Passive Test Table
  | TN | Equivalent<br/>Ability Score | 
  | :--: | :--: | 
  | 8 | 2 | 
@@ -15,6 +16,4 @@ The only mention of a passive-like test in AGE is in Modern AGE under "passive o
  | 15 | 20 | 
  | 16 | 35 | 
  | 17 | 71 | 
- | 18 | 216 | 
 
-For example a character needs Strength 5 to passively overcome an TN11 test without a roll
